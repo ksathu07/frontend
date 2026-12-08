@@ -1,0 +1,15 @@
+# CLARA auto-generated .gitignore
+
+# Environment
+.env
+.env.local
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Node
+node_modules/
+.next/
+out/
+dist/
